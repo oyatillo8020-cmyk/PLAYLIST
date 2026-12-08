@@ -3,7 +3,7 @@ const $ = id => document.getElementById(id);
 
 // Qo‘shiqlar ro‘yxati: mp3 fayllarni "music" papkasiga qo‘ying va shu yerga yozing
 const tracks = [
-  { name: "As It Was", url: "Harry Styles - As It Was (Official Video).mp3" },
+  
   { name: "Eyes Without A Face", url: "Billy Idol - Eyes Without A Face.mp3" },
   { name: "The Less I Know The Better", url: "Tame Impala - The Less I Know The Better (Official Video).mp3" },
   { name: "Borderline", url: "Tame Impala - Borderline (Official Audio).mp3" },
@@ -12,6 +12,7 @@ const tracks = [
   { name: "Dracula", url: "Tame Impala - Dracula (Official Video).mp3" },
   { name: "Ravyn Lenae - Love Me Not (Official Music Video).mp3", url: "Ravyn Lenae - Love Me Not (Official Music Video).mp3" },
   { name: "creless whisper", url: "VP6_tEYDQgc.mp3" },
+  { name: "As It Was", url: "Harry Styles - As It Was (Official Video).mp3" },
 ];
 
 let index = -1, shuffle = false, repeat = false;
